@@ -58,7 +58,7 @@ export const Privacy = () => (
     <div className="flex flex-col gap-4">
       <Eyebrow>Legal</Eyebrow>
       <h1 className="text-3xl font-semibold sm:text-4xl">Privacy Policy</h1>
-      <p className="text-sm text-ink-soft">Last updated: [Insert Date]</p>
+      <p className="text-sm text-ink-soft">Last updated: 15/10/2026</p>
       <p className="text-base leading-relaxed text-ink-soft">
         {site.name} respects your privacy. This Privacy Policy explains how we handle the
         information you provide when you use our website or contact us.
